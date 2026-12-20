@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The site is one scrolling page: every section is an anchor section rendered by `src/routes/index.tsx`; do not add routes for sections. Why: the owner requires a single-page site with anchor navigation.
+- All site copy and facts live in `src/lib/portfolio.ts`; section components in `src/components/site/` only render it. Why: content must be easy to update and audit against the resume.
