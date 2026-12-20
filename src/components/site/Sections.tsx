@@ -1,6 +1,6 @@
 import { ArrowUpRight, Award, GraduationCap, Linkedin, Mail, MapPin } from "lucide-react";
 
-import aboutAsset from "@/assets/about-dunes.webp.asset.json";
+import aboutAsset from "@/assets/about-portrait.webp.asset.json";
 import shoreAsset from "@/assets/twilight-shore.webp.asset.json";
 import {
   aboutTags,
@@ -61,12 +61,12 @@ export function About() {
             />
             <img
               src={aboutAsset.url}
-              alt="Sand dunes and dune grass in warm sunset light beside a calm sea"
-              width={1000}
-              height={1250}
+              alt="Portrait of Venu Pipavath"
+              width={336}
+              height={552}
               loading="lazy"
               decoding="async"
-              className="relative aspect-[4/5] w-full rounded-t-full object-cover"
+              className="relative aspect-[4/5] w-full rounded-t-full object-cover object-[50%_20%]"
             />
           </div>
         </Reveal>
