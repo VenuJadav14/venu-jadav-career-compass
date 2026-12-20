@@ -15,7 +15,7 @@ export function Hero() {
       {/* Coastal sunset, blended into the sand on the right */}
       <div
         aria-hidden
-        className="absolute inset-y-0 right-0 -z-10 w-full opacity-45 [mask-image:linear-gradient(to_bottom,black_10%,transparent_78%)] lg:w-[56%] lg:opacity-100 lg:[mask-image:linear-gradient(to_right,transparent,black_62%)]"
+        className="absolute inset-y-0 right-0 -z-10 w-full opacity-45 [mask-image:linear-gradient(to_bottom,black_10%,transparent_78%)] md:w-[52%] md:opacity-90 md:[mask-image:linear-gradient(to_right,transparent,black_70%)] lg:w-[56%] lg:opacity-100 lg:[mask-image:linear-gradient(to_right,transparent,black_62%)]"
       >
         <img
           src={heroAsset.url}
@@ -30,13 +30,13 @@ export function Hero() {
       </div>
 
       <div className={cn(container, "flex min-h-svh flex-col justify-center pt-32 pb-20")}>
-        <div className="max-w-3xl">
+        <div className="max-w-3xl md:max-w-[36rem] lg:max-w-3xl">
           <p className="eyebrow hero-enter flex items-center gap-3">
             <span className="h-px w-10 bg-primary" aria-hidden />
             Venu Pipavath (VJ)
           </p>
           <h1
-            className="hero-enter mt-7 font-display text-[2.9rem] font-medium leading-[1.02] text-balance sm:text-7xl lg:text-[5.5rem]"
+            className="hero-enter mt-7 font-display text-[2.9rem] font-medium leading-[1.02] text-balance sm:text-6xl md:text-7xl lg:text-[5.5rem]"
             style={{ animationDelay: "120ms" }}
           >
             AML / KYC &amp; <em className="text-primary-deep">Financial Crime</em> Professional

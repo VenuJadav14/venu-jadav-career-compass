@@ -24,8 +24,8 @@ const cardBase =
 export function About() {
   return (
     <section id="about" className={cn("bg-sand-soft", sectionPad)}>
-      <div className={cn(container, "grid items-center gap-14 lg:grid-cols-12 lg:gap-16")}>
-        <Reveal className="lg:col-span-7">
+      <div className={cn(container, "grid items-center gap-14 md:grid-cols-12 md:gap-10 lg:gap-16")}>
+        <Reveal className="md:col-span-7">
           <SectionHeading label="About Me" title="A Compliance Professional in Financial Crime" />
           <div className="mt-8 max-w-xl space-y-5 text-base leading-relaxed text-foreground/80 sm:text-lg">
             <p>
@@ -53,8 +53,8 @@ export function About() {
           </ul>
         </Reveal>
 
-        <Reveal delay={150} className="lg:col-span-5">
-          <div className="relative mx-auto max-w-sm lg:max-w-none">
+        <Reveal delay={150} className="md:col-span-5">
+          <div className="relative mx-auto max-w-sm md:mr-5 md:max-w-none lg:mr-0">
             <div
               aria-hidden
               className="absolute -top-5 -right-5 h-full w-full rounded-t-full border border-primary/50"
@@ -117,12 +117,12 @@ export function Experience() {
         <Reveal>
           <SectionHeading label="Professional Experience" title="A career in fintech and banking" />
         </Reveal>
-        <ol className="relative mt-16 space-y-10 before:absolute before:top-2 before:bottom-2 before:left-[5px] before:w-px before:bg-foreground/20 lg:before:left-[calc(15rem+5px)]">
+        <ol className="relative mt-16 space-y-10 before:absolute before:top-2 before:bottom-2 before:left-[5px] before:w-px before:bg-foreground/20 lg:before:left-[calc(17rem+5px)]">
           {experience.map((job) => (
-            <li key={job.company} className="relative pl-9 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:pl-0">
+            <li key={job.company} className="relative pl-9 lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:pl-0">
               <span
                 aria-hidden
-                className="absolute top-2 left-0 size-[11px] rounded-full bg-primary ring-4 ring-sand-soft lg:left-60"
+                className="absolute top-2 left-0 size-[11px] rounded-full bg-primary ring-4 ring-sand-soft lg:left-68"
               />
               <Reveal className="lg:pr-10 lg:text-right">
                 <p className="eyebrow pt-1 leading-relaxed">{job.period}</p>
@@ -172,7 +172,7 @@ export function Projects() {
                 </div>
                 <h3 className="mt-7 font-display text-3xl font-medium leading-tight">{project.title}</h3>
                 <p className="mt-3 text-[0.95rem] leading-relaxed text-muted-foreground">{project.summary}</p>
-                <dl className="mt-7 space-y-5 border-t border-border pt-7">
+                <dl className="mt-7 grid gap-5 border-t border-border pt-7 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-6 lg:grid-cols-1 lg:gap-5">
                   {project.sections.map((section) => (
                     <div key={section.label}>
                       <dt className="eyebrow">{section.label}</dt>
